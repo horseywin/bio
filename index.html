@@ -1,279 +1,804 @@
 <!DOCTYPE html>
-<html lang="en-US">
-  <head>
-    <link rel="stylesheet" href="styles.css">
-    <meta charset="utf-8">
-    <meta name="description" content="Hi, I am Zachary Cheung, a self-taught coder sharing my projects, coding journey, and love for Python, HTML, and beginner-friendly languages.">
-    <meta name="keywords" content="Zachary Cheung, horseywin, Zachary, Cheung, cheung, coding projects, beginner coder">
-    <meta name="author" content="Zachary Cheung">
-    <meta property="og:title" content="Zachary Cheung - Self-Taught Coder">
-    <meta property="og:description" content="Discover Zachary Cheung's coding projects and backstory. Learn about his journey in Python, HTML, and other beginner-friendly languages.">
-    <meta property="og:image" content="https://wallpapers.com/images/hd/coding-background-9izlympnd0ovmpli.jpg">
-    <meta property="og:type" content="website">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zachary Cheung | Developer &amp; Website Builder</title>
+  <meta name="description" content="Zachary Cheung is a self-taught developer who builds websites for local businesses. See his projects and certifications.">
+  <meta property="og:title" content="Zachary Cheung | Developer &amp; Website Builder">
+  <meta property="og:description" content="Projects, certifications and website services.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="coding-icon.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
 
-    <title>Zachary Cheung</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Favicons -->
-    <link rel="icon" href="coding-icon.png" type="image/svg+xml">
-        
-    <!--Font-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap" rel="stylesheet">
-    <!--Font-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5VG029S8QP"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5VG029S8QP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-5VG029S8QP");
+  </script>
 
-      gtag('config', 'G-5VG029S8QP');
-    </script>
-    <!-- person google identifer-->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Zachary Cheung",
-        "url": "https://horseywin.github.io/bio/",
-        "sameAs": [
-          "https://github.com/horseywin",
-          "https://www.reddit.com/user/Actual-Smell8272/",
-          "https://discordlookup.com/user/1119513901613195324",
-          "https://www.freecodecamp.org/Zachary-Cheung",
-          "https://www.horsey2019@duck.com"
-        ],
-        "jobTitle": "Self-taught Developer",
-        "alumniOf": "FreeCodeCamp",
-        "knowsAbout": ["Python", "HTML", "CSS", "AI Programming"]
-      }
-    </script>
-    <!--end of google identifer-->
+  <style>
+    :root {
+      --bg: #121212;
+      --card: #1e1e1e;
+      --line: #333;
+      --text: #d9d9d9;
+      --muted: #b0b0b0;
+      --fire: #ff5733;
+      --coral: #ff6f61;
+    }
 
-    <!--Project identifiers-->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Tetris Game",
-        "url": "https://horseywin.github.io/tetris",
-        "author": {
-          "@type": "Person",
-          "name": "Zachary Cheung"
-        },
-        "description": "A Tetris game built using colored emojis.",
-        "applicationCategory": "Game",
-        "operatingSystem": "All",
-        "programmingLanguage": "Python"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareSourceCode",
-        "name": "Arithmetic Arranger",
-        "url": "https://github.com/horseywin/arithmetic-arranger",
-        "author": {
-          "@type": "Person",
-          "name": "Zachary Cheung"
-        },
-        "description": "A Python script that arranges arithmetic problems vertically and horizontally.",
-        "programmingLanguage": "Python",
-        "codeRepository": "https://github.com/horseywin/arithmetic-arranger"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "name": "Online Bio",
-        "url": "https://horseywin.github.io/bio/",
-        "author": {
-          "@type": "Person",
-          "name": "Zachary Cheung"
-        },
-        "description": "An online biography of a zachary's freind"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareSourceCode",
-        "name": "Mock Linux Terminal",
-        "url": "https://github.com/horseywin/mock-linux-terminal",
-        "author": {
-          "@type": "Person",
-          "name": "Zachary Cheung"
-        },
-        "description": "A mock Linux terminal interface built with Python.",
-        "programmingLanguage": "Python",
-        "codeRepository": "https://github.com/horseywin/mock-linux-terminal"
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareSourceCode",
-        "name": "Time Calculator",
-        "url": "https://github.com/horseywin/time-calculator",
-        "author": {
-          "@type": "Person",
-          "name": "Zachary Cheung"
-        },
-        "description": "A Python program that adds or subtracts time durations.",
-        "programmingLanguage": "Python",
-        "codeRepository": "https://github.com/horseywin/time-calculator"
-      }
-    </script>
-    
-  </head>
-  <body>
-    <div id="navbar">
-      <img id="profile-picture" src="profile-thumbnail.jpg" alt="profile-picture">
-      <input type="checkbox" id="hamburger-check">
-      <label for="hamburger-check" class="checkbtn">
-        <i class="fas fa-bars"></i>
-      </label>
-      <div class="nav-mobile">
-          <a href="#welcome-section">Home</a>
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-      </div>
-      <ul>
-        <li class="slider-button"><a href="#welcome-section">Home</a></li>
-        <li class="slider-button"><a href="#projects">Projects</a></li>
-        <li class="slider-button"><a href="#about">About</a></li>
-        <li class="slider-button"><a href="#contact">Contact</a></li>
-      </ul>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Fira Code", ui-monospace, Menlo, monospace;
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--coral);
+    }
+
+    .wrap {
+      width: min(1040px, 100% - 32px);
+      margin-inline: auto;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(30, 30, 30, 0.95);
+      border-bottom: 1px solid var(--line);
+    }
+
+    header .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding-block: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      object-fit: cover;
+      border-radius: 0;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      background: var(--fire);
+      color: #111;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 85vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 64px 0;
+    }
+
+    .hero video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.3;
+    }
+
+    .hero .wrap {
+      position: relative;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 8vw, 4.5rem);
+      line-height: 1.2;
+      color: var(--fire);
+      text-shadow: 0 0 22px var(--fire);
+    }
+
+    .typed {
+      min-height: 3.4em;
+      font-size: clamp(1rem, 3vw, 1.4rem);
+      margin: 16px 0 24px;
+    }
+
+    .typed::after {
+      content: "▌";
+      color: var(--fire);
+      animation: blink 0.8s steps(1) infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    .button {
+      display: inline-block;
+      margin: 6px;
+      padding: 12px 24px;
+      border: 2px solid var(--fire);
+      border-radius: 30px;
+      background: var(--fire);
+      color: #111;
+      font-weight: 700;
+      text-decoration: none;
+      transition: box-shadow 0.3s, transform 0.3s;
+    }
+
+    .button.ghost {
+      background: transparent;
+      color: var(--text);
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 0 20px var(--fire);
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--fire);
+      text-shadow: 0 0 16px var(--fire);
+      font-size: clamp(1.6rem, 5vw, 2.3rem);
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 36px;
+    }
+
+    h3 {
+      color: var(--coral);
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--fire);
+      box-shadow: 0 0 18px rgba(255, 87, 51, 0.4);
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 16px;
+    }
+
+    /* Terminal box */
+    .terminal {
+      background: #0a0a0a;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+      max-width: 780px;
+      margin-inline: auto;
+    }
+
+    .terminal-bar {
+      background: var(--card);
+      padding: 8px 16px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .terminal-body {
+      padding: 24px;
+    }
+
+    .terminal-body p + p {
+      margin-top: 16px;
+    }
+
+    .prompt {
+      color: var(--fire);
+    }
+
+    .service {
+      text-align: center;
+      background: linear-gradient(180deg, transparent, rgba(255, 87, 51, 0.12));
+    }
+
+    .service .grid {
+      margin-bottom: 28px;
+      text-align: left;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* Fade in on scroll (only when JavaScript is running) */
+    .js .reveal {
+      opacity: 0;
+      transition: opacity 0.6s;
+    }
+
+    .js .reveal.visible {
+      opacity: 1;
+    }
+
+    /* Effects */
+    .big-icon {
+      display: block;
+      font-size: 2.6rem;
+      color: var(--fire);
+      margin-bottom: 14px;
+    }
+
+    .hero-icon {
+      display: block;
+      text-align: center;
+      font-size: 3.5rem;
+      margin-bottom: 12px;
+      text-shadow: 6px 5px 0 var(--fire);
+    }
+
+    #embers {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 20;
+    }
+
+    #glow {
+      position: fixed;
+      top: -200px;
+      left: -200px;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 87, 51, 0.14), transparent 65%);
+      pointer-events: none;
+      z-index: 19;
+    }
+
+    #progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--fire), #ffd166);
+      box-shadow: 0 0 12px var(--fire);
+      z-index: 30;
+    }
+
+    h1:hover {
+      animation: glitch 0.3s steps(2) infinite;
+    }
+
+    @keyframes glitch {
+      0% { text-shadow: 4px 0 #00e5ff, -4px 0 #ff007a; }
+      100% { text-shadow: -4px 0 #00e5ff, 4px 0 #ff007a; }
+    }
+
+    h2 {
+      animation: pulse 2.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulse {
+      to { text-shadow: 0 0 30px var(--fire); }
+    }
+
+    .button {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .button::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      transform: skewX(-20deg);
+    }
+
+    .button:hover::after {
+      left: 130%;
+      transition: left 0.6s;
+    }
+
+    /* Project pop-ups */
+    #projects .card {
+      cursor: pointer;
+    }
+
+    .more {
+      background: none;
+      border: 0;
+      color: var(--coral);
+      font: inherit;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    dialog {
+      padding: 0;
+      margin: auto;
+      width: min(640px, 100% - 32px);
+      max-height: 85vh;
+      overflow-y: auto;
+      background: var(--card);
+      color: var(--text);
+      border: 2px solid var(--fire);
+      border-radius: 18px;
+      box-shadow: 0 0 40px rgba(255, 87, 51, 0.5);
+    }
+
+    dialog[open] {
+      animation: pop 0.25s ease-out;
+    }
+
+    @keyframes pop {
+      from { opacity: 0; transform: scale(0.9); }
+    }
+
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.75);
+    }
+
+    .dialog-body {
+      padding: 24px;
+    }
+
+    .dialog-body img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: contain;
+      margin: 12px 0;
+    }
+
+    .dialog-body p {
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+    }
+
+    .close {
+      float: right;
+      background: none;
+      border: 0;
+      color: var(--text);
+      font-size: 1.8rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #embers, #glow { display: none; }
+      html { scroll-behavior: auto; }
+      * { animation: none !important; transition: none !important; }
+      .hero video { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="progress" aria-hidden="true"></div>
+  <div id="glow" aria-hidden="true"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="profile-thumbnail.jpg" alt="">
+        Zachary Cheung
+      </a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#websites">Websites</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <div id="welcome-section">
-      <video autoplay muted loop id="coding-screensaver">
+  </header>
+
+  <main id="top">
+
+    <div class="hero">
+      <video autoplay muted loop playsinline aria-hidden="true">
         <source src="coding-screensaver.mp4" type="video/mp4">
       </video>
-      <h1 id="hero-text">Hi, I'm Zachary</h1>
-      <h2 id="hero-subtitle">a self-taught teen developer</h2>
-      <a href="github.com/horseywin"><button id="view-my-work-button">View my github</button></a>
-    </div>
-    <h1 class="heading">About the Journey</h1>
-    <h3 class="subtitle">Figuring Things Out, One Line of Code at a Time</h3>
-    <div id="about">
-      <i class="fa-solid fa-code"></i>
-      <div id="about-text-container">
-        <p id="about-description">Hello there! I'm Zachary Cheung. I enjoy programming after school, mainly working with HTML, CSS, and Python. I first got into coding in grade 5 with Scratch, but after being banned, I moved to text-based languages. I've just finished learning python automation like sending emails and creating files/folders. I'm working on making a chess game in python and learning some basic physics concepts</p>
+      <div class="wrap">
+        <h1>Hi, I'm Zachary</h1>
+        <p class="typed" id="typed">A self-taught developer.</p>
+        <a class="button" href="#websites"><i class="fa-solid fa-rocket" aria-hidden="true"></i> Get a website</a>
+        <a class="button ghost" href="https://github.com/horseywin" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View my GitHub</a>
       </div>
     </div>
-    <div id="services">
-      <h1 class="heading">What I can to do</h1>
-      <h3 class="subtitle">Skills I've accumalated over time...</h3>
-      <div id="service-cards">
-        <div id="service-cards">
-          <div class="service-card">
-            <h2>Website Building</h2>
-            <p>Html, css, keyframes but no JavaScript</p>
-          </div>
-          <div class="service-card">
-            <h2>Advanced Python</h2>
-            <p>Concepts like Object Oriented Programming, threading and external APIs</p>
-          </div>
-          <div class="service-card">
-            <h2>MacOS Terminal Expertise</h2>
-            <p>Install CLIs, Python modules and APIs, make files and run them.</p>
-          </div>
-          <div class="service-card">
-            <h2>Browser Control though selenium</h2>
-            <p>Control computers though python code to automate boring things</p>
-          </div>
-          <div class="service-card">
-            <h2>Hacking and networking basics</h2>
-            <p>Very beginner hacking concepts and networking understanding and certification</p>
-          </div>
-        </div>
-    </div>
-    <h1 class="heading">Projects & Experiments</h1>
-    <h3 class="subtitle">Side projects and certification projects</h3>
-    <div id="projects">
-      <div class="project-tile" id="tetris-game">
-        <h2 class="project-title">Tetris</h2>
-      </div>
-        <div class="project-tile" id="arithmetic-arranger">
-          <h2 class="project-title">Arithmetic arranger</h2>
-        </div>
-        <div class="project-tile" id="online-bio">
-          <h2 class="project-title">Online Bio</h2>
-        </div>
-      <a href="https://github.com/horseywin/Mock-Linux-Terminal-">
-        <div class="project-tile" id="linux-terminal">
-          <h2 class="project-title">Mock Linux Terminal</h2>
-        </div>
-      </a>
-      <a href="https://github.com/horseywin/Time-adder--python-">
-        <div class="project-tile" id="time_calculator">
-          <h2 class="project-title">Time Calculator</h2>
-        </div>
-      </a>
-    </div>
-    <div id="certifications">
-      <h1 class="heading">Certifications I’ve Earned</h1>
-      <h3 class="subtitle"> Milestones on My Self-Taught Journey</h3>
-      <div id="certifications-container">
-        <div class="certificate">
-          <i class="fa-brands fa-free-code-camp"></i>
-          <h2>Responsive Web Design</h2>
-          <p>Issued by <a class="underline" target="_blank" href="https://www.freecodecamp.org/">FreeCodeCamp</a></p>
-          <button><a target="_blank" href="https://www.freecodecamp.org/certification/Zachary-Cheung/responsive-web-design">View Certificate</a></button>
-        </div>
-        <div class="certificate">
-          <i class="fa-solid fa-shield-halved"></i>
-          <h2>Networking Basics</h2>
-          <p>Issued by <a class="underline" target="_blank" href="https://www.cybrary.it/">Cybrary</a></p>
-          <button><a target="_blank" href="https://app.cybrary.it/courses/api/certificate/CC-f526fc6f-3b57-46cf-8789-f7e4f95b0c69/view">View Certificate</a></button>
-        </div>
-        <div class="certificate">
-          <i class="fa-brands fa-free-code-camp"></i>
-          <h2>Scientific Computing with Python</h2>
-          <p>Issued by <a class="underline" target="_blank" href="https://www.freecodecamp.org/">FreeCodeCamp</a></p>
-          <button><a target="_blank" href="https://www.freecodecamp.org/certification/zachary-cheung/scientific-computing-with-python-v7">View Certificate</a></button>
+
+    <section id="about" class="wrap reveal">
+      <i class="hero-icon fa-solid fa-code" aria-hidden="true"></i>
+      <h2>About the Journey</h2>
+      <p class="subtitle">Figuring things out, one line of code at a time</p>
+      <div class="terminal">
+        <div class="terminal-bar">zachary@bio: ~</div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> cat about.txt</p>
+          <p>I enjoy programming, mainly with Python, HTML and CSS. I started out with Scratch, then moved to text-based languages.</p>
+          <p>Lately I've been building websites, learning JavaScript and exploring artificial intelligence. I'm still learning, and that's the fun part.</p>
         </div>
       </div>
+    </section>
+
+    <section id="websites" class="service reveal">
+      <div class="wrap">
+        <h2>Need a website?</h2>
+        <p class="subtitle">I build clean, mobile-friendly sites for local businesses</p>
+        <div class="grid">
+          <article class="card">
+            <i class="big-icon fa-solid fa-globe" aria-hidden="true"></i>
+            <h3>New websites</h3>
+            <p>Show customers what you do, where you are and how to reach you.</p>
+          </article>
+          <article class="card">
+            <i class="big-icon fa-solid fa-paintbrush" aria-hidden="true"></i>
+            <h3>Redesigns</h3>
+            <p>Give your current site a fresh look that works well on phones.</p>
+          </article>
+          <article class="card">
+            <i class="big-icon fa-solid fa-rotate" aria-hidden="true"></i>
+            <h3>Updates</h3>
+            <p>New photos, hours, menus and other small changes after launch.</p>
+          </article>
+        </div>
+        <a class="button" href="https://zacharycheung.com">See my website service</a>
+        <a class="button ghost" href="mailto:me@zacharycheung.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email me</a>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap reveal">
+      <h2>Projects &amp; Experiments</h2>
+      <p class="subtitle">Side projects and certification work</p>
+      <div class="grid">
+        <article class="card">
+          <img src="Tetris-Thumbnail.jpeg" alt="Tetris project">
+          <h3>Tetris</h3>
+          <p>Tetris written in Python using coloured emoji blocks. One of my most challenging builds.</p>
+          <button type="button" class="more" data-dialog="tetris-dialog">Learn more</button>
+        </article>
+        <article class="card">
+          <img src="mock-linux-thumbnail.png" alt="Mock Linux Terminal project">
+          <h3>Mock Linux Terminal</h3>
+          <p>A terminal-style interface built with Python.</p>
+          <button type="button" class="more" data-dialog="terminal-dialog">Learn more</button>
+        </article>
+        <article class="card">
+          <img src="calculator-thumbnail.png" alt="Arithmetic Arranger project">
+          <h3>Arithmetic Arranger</h3>
+          <p>Lays out addition and subtraction problems vertically, like on paper.</p>
+          <button type="button" class="more" data-dialog="arranger-dialog">Learn more</button>
+        </article>
+        <article class="card">
+          <img src="time-calculator-thumbnail.png" alt="Time Calculator project">
+          <h3>Time Calculator</h3>
+          <p>A Python program for working with time durations.</p>
+          <button type="button" class="more" data-dialog="time-dialog">Learn more</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications" class="wrap reveal">
+      <h2>Certifications</h2>
+      <p class="subtitle">Milestones so far</p>
+      <div class="grid">
+        <article class="card">
+          <i class="big-icon fa-solid fa-robot" aria-hidden="true"></i>
+            <h3>CS50's Introduction to Artificial Intelligence with Python</h3>
+          <p>Harvard University (CS50)</p>
+        </article>
+        <article class="card">
+          <i class="big-icon fa-brands fa-free-code-camp" aria-hidden="true"></i>
+            <h3>Scientific Computing with Python</h3>
+          <p>freeCodeCamp</p>
+          <a href="https://www.freecodecamp.org/certification/zachary-cheung/scientific-computing-with-python-v7" target="_blank" rel="noopener"><i class="fa-solid fa-certificate" aria-hidden="true"></i> View certificate</a>
+        </article>
+        <article class="card">
+          <i class="big-icon fa-brands fa-free-code-camp" aria-hidden="true"></i>
+            <h3>Responsive Web Design</h3>
+          <p>freeCodeCamp</p>
+          <a href="https://www.freecodecamp.org/certification/Zachary-Cheung/responsive-web-design" target="_blank" rel="noopener"><i class="fa-solid fa-certificate" aria-hidden="true"></i> View certificate</a>
+        </article>
+        <article class="card">
+          <i class="big-icon fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <h3>Networking Basics</h3>
+          <p>Cybrary</p>
+          <a href="https://app.cybrary.it/courses/api/certificate/CC-f526fc6f-3b57-46cf-8789-f7e4f95b0c69/view" target="_blank" rel="noopener"><i class="fa-solid fa-certificate" aria-hidden="true"></i> View certificate</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap reveal">
+      <h2>Say hello</h2>
+      <p class="subtitle">Questions, ideas or a website you need built</p>
+      <p style="text-align:center">
+        <a class="button" href="mailto:me@zacharycheung.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> me@zacharycheung.com</a>
+        <a class="button ghost" href="https://github.com/horseywin" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        <a class="button ghost" href="https://www.freecodecamp.org/Zachary-Cheung" target="_blank" rel="noopener"><i class="fa-brands fa-free-code-camp" aria-hidden="true"></i> freeCodeCamp</a>
+      </p>
+    </section>
+
+  </main>
+
+
+  <dialog id="tetris-dialog" aria-labelledby="tetris-title">
+    <div class="dialog-body">
+      <button type="button" class="close" aria-label="Close">&times;</button>
+      <h3 id="tetris-title">Tetris</h3>
+      <img src="Tetris-Game-Coding.png" alt="Tetris screenshot">
+      <p>This project was a challenge. It started when my teacher mentioned an assessment about building a Tetris game, and the only language I could do it in was Python.</p>
+      <p>Python isn't really a language for games or interfaces, so I used coloured emojis like 🟥 🟦 🟨 to give it a decent look. It took me weeks, and it was my hardest and most complex project at the time.</p>
+      <a class="button" href="https://github.com/horseywin/Tetris-Game" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View code</a>
     </div>
-    <div id="contact">
-      <h1 class="heading" id="about-heading">Check out my other profiles</h1>
-      <a  href="https://github.com/horseywin" target="_blank">
-        <i class="fa-brands fa-github"></i>
-        <p>Github</p>
-      </a>
-      <a  href="https://discordlookup.com/user/1119513901613195324"  target="_blank">
-        <i class="fa-brands fa-discord"></i>
-        <p>Discord</p>
-      </a>
-      <a href="mailto:horsey2019@duck.com">
-        <i class="fa-solid fa-envelope"></i>
-        <p>Mail</p>
-      </a>
-      <a href="https://www.freecodecamp.org/Zachary-Cheung" target="_blank">
-        <i class="fa-brands fa-free-code-camp"></i>
-        <p>FreeCodeCamp</p>
-      </a>
+  </dialog>
+
+  <dialog id="terminal-dialog" aria-labelledby="terminal-title">
+    <div class="dialog-body">
+      <button type="button" class="close" aria-label="Close">&times;</button>
+      <h3 id="terminal-title">Mock Linux Terminal</h3>
+      <img src="mock-linux-thumbnail.png" alt="Mock Linux Terminal screenshot">
+      <p>A pretend Linux terminal written in Python, where you can type commands and explore a folder structure.</p>
+      <a class="button" href="https://github.com/horseywin/Mock-Linux-Terminal-" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View code</a>
     </div>
-    <div id="disclaimer">
-      <h1 class="heading"><i class="fa-solid fa-circle-info"></i> DISCLAIMER</h1>
-      <h2>Before you visit my website, please note:</h2>
-      <ul>
-        <li>I'm <span class="underline">not</span> a professional developer</li>
-        <li>I <span class="underline">did</span> make this website on my own</li>
-        <li>I don't know any <span class="underline">backend</span>...yet</li>
-      </ul>
-      <h2>However, despite this, I <span class="underline">can</span> make a website like this for you!</h2>
-      <button onclick="hideDisclaimer()" id="i-understand">Don't show again</button>
+  </dialog>
+
+  <dialog id="arranger-dialog" aria-labelledby="arranger-title">
+    <div class="dialog-body">
+      <button type="button" class="close" aria-label="Close">&times;</button>
+      <h3 id="arranger-title">Arithmetic Arranger</h3>
+      <img src="Arithmetic-Arranger.png" alt="Arithmetic Arranger screenshot">
+      <p>One of my early projects, made for freeCodeCamp's Scientific Computing with Python course. It takes simple addition and subtraction problems and arranges them vertically, the way you would solve them on paper.</p>
+      <p>I made it to strengthen my understanding of string manipulation, loops and basic Python syntax, and finishing it gave me confidence to solve problems with code.</p>
+      <a class="button" href="https://github.com/horseywin/Simple-yet-complex-arithmetic-arranger-addition-and-subtraction-" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View code</a>
     </div>
-    
-    <!-- JavaScript -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js" defer></script>
-    <script src="script.js"></script>
-    <!--Javascript-->
-  </body>
+  </dialog>
+
+  <dialog id="time-dialog" aria-labelledby="time-title">
+    <div class="dialog-body">
+      <button type="button" class="close" aria-label="Close">&times;</button>
+      <h3 id="time-title">Time Calculator</h3>
+      <img src="time-calculator-thumbnail.png" alt="Time Calculator screenshot">
+      <p>A Python program that adds a length of time to a starting time and works out the result, including AM or PM and the day.</p>
+      <a class="button" href="https://github.com/horseywin/Time-adder--python-" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> View code</a>
+    </div>
+  </dialog>
+
+  <footer>&copy; <span id="year"></span> Zachary Cheung</footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Typing effect under the heading
+    const typed = document.getElementById("typed");
+    const phrases = [
+      "A self-taught developer.",
+      "I build websites for local businesses.",
+      "I enjoy Python and AI."
+    ];
+
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      let phrase = 0;
+      let length = 0;
+      let deleting = false;
+
+      function type() {
+        length += deleting ? -1 : 1;
+        typed.textContent = phrases[phrase].slice(0, length);
+
+        let delay = deleting ? 30 : 60;
+
+        if (!deleting && length === phrases[phrase].length) {
+          deleting = true;
+          delay = 1800;
+        } else if (deleting && length === 0) {
+          deleting = false;
+          phrase = (phrase + 1) % phrases.length;
+        }
+
+        setTimeout(type, delay);
+      }
+
+      type();
+    }
+
+    // Fade sections in as they scroll into view
+    if ("IntersectionObserver" in window) {
+      document.documentElement.classList.add("js");
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      });
+
+      document.querySelectorAll(".reveal").forEach((section) => observer.observe(section));
+    }
+
+    // Project pop-ups: click a project card to open it
+    document.querySelectorAll("#projects .card").forEach((card) => {
+      const dialog = document.getElementById(card.querySelector(".more").dataset.dialog);
+      card.addEventListener("click", () => dialog.showModal());
+    });
+
+    // Close with the X or by clicking outside (Esc also works)
+    document.querySelectorAll("dialog").forEach((dialog) => {
+      dialog.addEventListener("click", (event) => {
+        if (event.target === dialog || event.target.closest(".close")) {
+          dialog.close();
+        }
+      });
+    });
+
+    // Scroll progress bar
+    window.addEventListener("scroll", () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById("progress").style.width = (window.scrollY / max) * 100 + "%";
+    });
+
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const canvas = document.getElementById("embers");
+      const ctx = canvas.getContext("2d");
+      const glow = document.getElementById("glow");
+      const colours = ["#ff5733", "#ff6f61", "#ffd166"];
+      let particles = [];
+
+      function resize() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      function spark(x, y, vx, vy, life) {
+        const colour = colours[Math.floor(Math.random() * colours.length)];
+        particles.push({ x, y, vx, vy, life, max: life, colour });
+      }
+
+      window.addEventListener("resize", resize);
+      resize();
+
+      // Cursor glow and trail
+      window.addEventListener("pointermove", (event) => {
+        glow.style.transform = `translate(${event.clientX}px, ${event.clientY}px)`;
+        spark(event.clientX, event.clientY, Math.random() - 0.5, Math.random() - 0.5, 35);
+      });
+
+      // Burst on click
+      window.addEventListener("pointerdown", (event) => {
+        for (let i = 0; i < 30; i++) {
+          const angle = (i / 30) * Math.PI * 2;
+          const speed = 2 + Math.random() * 4;
+          spark(event.clientX, event.clientY, Math.cos(angle) * speed, Math.sin(angle) * speed, 45);
+        }
+      });
+
+      function draw() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Embers drifting up from the bottom
+        if (Math.random() < 0.2) {
+          spark(Math.random() * canvas.width, canvas.height, Math.random() - 0.5, -1 - Math.random(), 220);
+        }
+
+        particles = particles.filter((p) => p.life > 0);
+
+        particles.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.life--;
+          ctx.globalAlpha = p.life / p.max;
+          ctx.fillStyle = p.colour;
+          ctx.fillRect(p.x, p.y, 3, 3);
+        });
+
+        requestAnimationFrame(draw);
+      }
+
+      draw();
+
+      // 3D tilt on cards (mouse only)
+      document.querySelectorAll(".card").forEach((card) => {
+        card.addEventListener("pointermove", (event) => {
+          if (event.pointerType !== "mouse") return;
+          const box = card.getBoundingClientRect();
+          const x = (event.clientX - box.left) / box.width - 0.5;
+          const y = (event.clientY - box.top) / box.height - 0.5;
+          card.style.transform = `perspective(700px) rotateX(${-y * 10}deg) rotateY(${x * 10}deg) translateY(-6px)`;
+        });
+
+        card.addEventListener("pointerleave", () => {
+          card.style.transform = "";
+        });
+      });
+    }
+  </script>
+</body>
 </html>
